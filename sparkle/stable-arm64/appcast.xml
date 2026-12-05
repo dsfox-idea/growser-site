@@ -5,14 +5,14 @@
     <description>Growser auto-update feed (stable-arm64 channel). Sparkle is the active macOS updater; Chromium's Omaha 4 is deferred (#51). The archive is signed with an Apple Developer ID and notarized. See https://growser.org/updates.html for how updates arrive on each platform.</description>
     <language>en</language>
     <item>
-      <title>Growser 159.26.1129.0</title>
-      <description>Growser 159.26.1129.0</description>
-      <sparkle:version>159.26.1129.0</sparkle:version>
-      <sparkle:shortVersionString>159.26.1129.0</sparkle:shortVersionString>
+      <title>Growser 159.26.1205.0</title>
+      <description>Growser 159.26.1205.0</description>
+      <sparkle:version>159.26.1205.0</sparkle:version>
+      <sparkle:shortVersionString>159.26.1205.0</sparkle:shortVersionString>
       <sparkle:os>macos</sparkle:os>
-      <enclosure url="https://growser.org/mac/Growser-159.26.1129.0-mac-arm64.zip"
-                 sparkle:edSignature="0WE82gTyOTrL1xQMCUFIyoiy1n3FyjIbdJA0C2kDb8RWdIbrYghDedVm29VHvWZ75h1iEFEIhRSMXbVxu2YnCA=="
-                 length="221630323"
+      <enclosure url="https://growser.org/mac/Growser-159.26.1205.0-mac-arm64.zip"
+                 sparkle:edSignature="dbDsRamA1jT7llI3FlCBtXslqwreoRikfy84nDYM/arxykoRlQuNc4Pc8M4pvyJDiCHu2ioVXmC697gqHEMgCw=="
+                 length="221759278"
                  type="application/octet-stream"/>
     </item>
   </channel>
