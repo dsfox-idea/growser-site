@@ -198,9 +198,8 @@
     send diagnostic data.
   </p>
   <p>
-    Until you answer, nothing is sent. In a managed environment an administrator
-    can forbid sending by policy, and that overrides your choice in both
-    directions.
+    Until you answer, nothing is sent. No policy set on the computer overrides
+    your choice in either direction.
   </p>
   <p>
     This applies to Windows (builds 152.26.824.1 and newer) and to macOS
@@ -358,6 +357,21 @@
     cloud.
   </p>
 
+  <h2>What is switched off, and why</h2>
+  <ul>
+    <li><b>Google's verdict on downloaded files.</b> Chromium sends Google
+    details of each file you download (its hash and where it came from) and
+    gets back a verdict such as "rarely downloaded" or "dangerous". Growser does
+    not send them, so there is no such verdict. The address a file comes from
+    is still checked against the Safe Browsing lists, like any page.</li>
+    <li><b>Administrator policies.</b> Growser does not read browser policies
+    from the Windows registry, managed macOS preferences, policy files on
+    Linux, Android device management or cloud management. That is the channel
+    unwanted software uses to force extensions, a search engine or a home page
+    on a browser, so it is closed. The flip side: Growser cannot be managed
+    centrally and is not meant for an organisation's managed computers.</li>
+  </ul>
+
   <h2>What we are not responsible for</h2>
   <ul>
     <li><b>The sites you open.</b> What they collect and how they use it is described in their policies, not in this one. The browser only shows what you asked it to open.</li>
@@ -394,7 +408,7 @@
     beside them. The list above was compiled from the code, not from memory.
   </div>
 
-  <p class="foot">Updated 23 October 2026. This English text is a translation; the Russian version is the one written first.</p>
+  <p class="foot">Updated 6 December 2026. This English text is a translation; the Russian version is the one written first.</p>
 </main>
 
 <main lang="ru" class="wrap">
@@ -517,9 +531,8 @@
     «Автоматически отправлять данные диагностики».
   </p>
   <p>
-    Пока вы не ответили, не отправляется ничего. В корпоративной среде
-    администратор может запретить отправку политикой, и она перекрывает ваш
-    выбор в обе стороны.
+    Пока вы не ответили, не отправляется ничего. Никакая политика, заданная на
+    компьютере, не перекрывает ваш выбор ни в одну сторону.
   </p>
   <p>
     Это касается и Windows (сборки 152.26.824.1 и новее), и macOS (152.26.825.0
@@ -676,6 +689,22 @@
     браузера не попадают в резервные копии Android в облаке Google.
   </p>
 
+  <h2>Что выключено и почему</h2>
+  <ul>
+    <li><b>Вердикт Google о скачанных файлах.</b> Chromium отправляет в Google
+    сведения о каждом скачанном файле (его хэш и откуда он взят) и получает
+    ответ вроде «редко скачивают» или «опасен». Growser их не отправляет, поэтому
+    такого ответа нет. Адрес, с которого берётся файл, по-прежнему сверяется со
+    списками Safe Browsing, как любая страница.</li>
+    <li><b>Политики администратора.</b> Growser не читает политики браузера из
+    реестра Windows, управляемых настроек macOS, файлов политик в Linux,
+    управления устройством на Android и облачного управления. Этим каналом
+    пользуются нежелательные программы, чтобы навязать браузеру расширения,
+    поисковик или домашнюю страницу, поэтому он закрыт. Обратная сторона:
+    Growser нельзя настроить централизованно, и он не рассчитан на управляемые
+    компьютеры организаций.</li>
+  </ul>
+
   <h2>За что мы не отвечаем</h2>
   <ul>
     <li><b>За сайты, которые вы открываете.</b> Что они собирают и как это используют — описано в их политиках, не в этой. Браузер лишь показывает то, что вы попросили открыть.</li>
@@ -712,7 +741,7 @@
     который лежит рядом с ними. Список выше составлен по коду, а не по памяти.
   </div>
 
-  <p class="foot">Обновлено 23 октября 2026 года.</p>
+  <p class="foot">Обновлено 6 декабря 2026 года.</p>
 </main>
 
 </body>
